@@ -1,0 +1,19 @@
+{
+  "title": "盐湖城各普查区的公园 500 米缓冲区覆盖率",
+  "bbox": [-112.110, 40.694, -111.731, 40.859],
+  "layout": "a4_landscape",
+  "layers": ["analysis", "boundary"],
+  "analysis": {
+    "zones": {"layer": "tracts"},
+    "targets": {"layer": "parks"},
+    "metric": "coverage",
+    "bufferMeters": 500
+  },
+  "theme": {
+    "layer": "analysis",
+    "field": "COVER_PCT",
+    "method": "jenks",
+    "classes": 5,
+    "title": "市界内普查区面积覆盖率（%） · 自然断点分级 · 括号内为普查区数"
+  }
+}

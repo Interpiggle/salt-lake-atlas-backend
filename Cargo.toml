@@ -1,0 +1,37 @@
+[package]
+name = "salt-lake-atlas"
+version = "0.1.0"
+edition = "2021"
+default-run = "salt-lake-atlas"
+
+[dependencies]
+geo = "0.31"
+geojson = "0.24"
+serde_json = "1"
+tiny_http = "0.12"
+rstar = "0.12"
+rayon = "1"
+tiny-skia = "0.11"
+png = "0.18"
+image = { version = "0.25.10", default-features = false, features = ["jpeg"] }
+flate2 = "1"
+ttf-parser = "0.25"
+base64 = "0.22"
+serde = {version="1",features=["derive"]}
+lru = "0.12"
+pdf-writer = "0.12"
+svg2pdf = { version = "0.13", default-features = false, features = ["text"] }
+rusqlite = { optional = true, version = "0.37", features = ["bundled"] }
+
+resvg = {version="0.45",default-features=false,features=["text"]}
+geos = { version = "11.3", features = ["static", "v3_12_0", "geo"] }
+zip = {version="4.6",optional=true,default-features=false,features=["deflate"]}
+tempfile = {version="3.23", optional=true}
+
+[features]
+import = ["dep:rusqlite","dep:zip","dep:tempfile"]
+
+[[bin]]
+name = "prepare-atlas"
+path = "src/bin/prepare.rs"
+required-features = ["import"]

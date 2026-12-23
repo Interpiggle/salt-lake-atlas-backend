@@ -1,0 +1,23 @@
+{
+  "title": "盐湖城各普查区的兴趣点分布",
+  "subtitle": "按市界裁剪普查区，圆的大小表示区内兴趣点数量等级。",
+  "coordinates": true,
+  "dpi": 192,
+  "layout": "a4_landscape",
+  "bbox": [-112.110, 40.694, -111.731, 40.859],
+  "layers": ["tracts", "roads", "boundary"],
+  "detail": "adaptive",
+  "visibility": {"roads": {"minZoom": 14}},
+  "theme": {
+    "layer": "tracts", "field": "POI_COUNT",
+    "method": "graduated", "classes": 5,
+    "title": "各普查区的兴趣点总数"
+  },
+  "scaleThemes": [
+    {"minZoom": 13, "theme": {
+      "layer": "tracts", "field": "POI_COUNT",
+      "method": "dot_density", "dotValue": 5,
+      "title": "兴趣点数量示意（随机布点，不代表实际位置）"
+    }}
+  ]
+}

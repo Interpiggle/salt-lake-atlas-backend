@@ -1,0 +1,20 @@
+{
+  "bbox": [-111.886, 40.735, -111.862, 40.757],
+  "layers": ["tracts", "parks", "roads", "places"],
+  "title": "盐湖城 · 自由公园 500 米范围内的兴趣点",
+  "layout": "a4_landscape",
+  "theme": {
+    "layer": "tracts",
+    "field": "POI_COUNT",
+    "method": "quantile",
+    "classes": 5
+  },
+  "selection": {
+    "layer": "places",
+    "source": {"layer": "parks", "id": 866},
+    "meters": 500
+  },
+  "graphics": [
+    {"kind":"text","position":[-111.878,40.744],"text":"Liberty Park","style":{"color":[35,44,41],"size":16}}
+  ]
+}

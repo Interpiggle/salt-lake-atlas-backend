@@ -1,0 +1,15 @@
+{
+  "title": "盐湖城自由公园与周边街区",
+  "subtitle": "Liberty Park  ·  Salt Lake City, Utah",
+  "coordinates": true,
+  "dpi": 192,
+  "layout": "a4_landscape",
+  "bbox": [-111.893, 40.7365, -111.856, 40.7518],
+  "detail": "adaptive",
+  "layers": ["parks", "buildings", "roads", "places"],
+  "labels": [
+    {"layer": "parks", "priorityField": "ACRES", "size": 16},
+    {"layer": "roads", "minZoom": 13, "priorityField": "SPEED_LMT", "size": 12, "limit": 30},
+    {"layer": "places", "minZoom": 15, "size": 11, "limit": 20}
+  ]
+}

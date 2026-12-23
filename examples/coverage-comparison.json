@@ -1,0 +1,26 @@
+{
+  "title": "盐湖城公园 500 米范围的面积覆盖率",
+  "subtitle": "按普查区统计市界内的面积比例。以公园边界向外缓冲 500 米，重叠区域仅计算一次。",
+  "coordinates": true,
+  "dpi": 192,
+  "layout": "a4_landscape",
+  "bbox": [-112.110, 40.694, -111.731, 40.859],
+  "layers": ["analysis", "boundary"],
+  "analysis": {
+    "zones": {"layer": "tracts"},
+    "targets": {"layer": "parks"},
+    "metric": "coverage",
+    "bufferMeters": 500
+  },
+  "theme": {
+    "layer": "analysis",
+    "field": "COVER_PCT",
+    "method": "fixed",
+    "breaks": [0, 20, 40, 60, 80, 100],
+    "palette": "teal",
+    "title": "市界内各普查区的面积覆盖率（%）"
+  },
+  "labels": [
+    {"layer": "analysis", "field": "COVER_PCT", "decimals": 0, "suffix": "%", "priorityField": "ZONE_M2", "size": 12, "limit": 67}
+  ]
+}

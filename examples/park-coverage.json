@@ -1,0 +1,10 @@
+{
+  "analysis": {
+    "zones": {"layer": "tracts"},
+    "targets": {"layer": "parks"},
+    "metric": "coverage",
+    "bufferMeters": 500
+  },
+  "orderBy": {"field": "COVER_PCT", "direction": "asc"},
+  "fields": ["GEOID", "name", "ZONE_M2", "MATCH_COUNT", "COVER_M2", "GAP_M2", "COVER_PCT"]
+}

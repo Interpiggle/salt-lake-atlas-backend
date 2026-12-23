@@ -1,0 +1,7 @@
+{
+  "title": "公园缓冲区覆盖率随距离的变化",
+  "targets": {"layer": "parks"},
+  "distances": [300, 500, 800],
+  "palette": "teal",
+  "dpi": 192
+}
